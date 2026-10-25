@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; manifest-src 'self' data:; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; manifest-src 'self' data:; base-uri 'self'">
 <!-- v3.5.155 NO AD TECH ON TRAILER-LOAD.COM · EVER (my order, 2026-07-20). SOPIPA-class student-privacy laws prohibit ad tech on school-purpose services; district vetting scans for the tag. The AdSense account lives on other F-Keys properties only. Do not re-add. -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22LOCK%C2%B7IN%22%2C%22short_name%22%3A%22LOCK%C2%B7IN%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23140d08%22%2C%22theme_color%22%3A%22%23c8791e%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22ring-logo.png%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fpng%22%7D%5D%7D">
@@ -37,10 +37,10 @@
 /* TYPE FLOOR: bare <small>/<sub>/<sup> otherwise inherit the browser's 0.8em
    shrink and land under 11px with no declaration for the gate to catch.
    Class-specific rules outrank this, so it only floors the uncovered ones. */
-small,sub,sup{font-size:11px;}
+small,sub,sup{font-size:13px;}
 
 /* ================================================================
-   LOCK IN v3.9.1013
+   LOCK IN v3.9.1014
    LOCK IN · V. Gonzalez · © 2026
    CSS: Warm-industrial LIGHT dock (default), warm-dark toggle, amber+teal.
 
@@ -123,7 +123,7 @@ html,body{width:100%;height:100dvh;color:var(--t1);
 #stats-panel::before{display:none;}
 .sb-cell{display:flex;flex-direction:column;justify-content:center;gap:3px;
   padding:7px 15px;border-right:1px solid var(--border);min-width:0;}
-.sb-cell .sp-lbl{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;
+.sb-cell .sp-lbl{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;
   color:var(--t2);text-transform:uppercase;font-weight:bold;margin:0;white-space:nowrap;line-height:1;}
 .sb-cell .sp-med{font-family:'Share Tech Mono',monospace;font-size:22px;font-weight:bold;color:var(--t1);line-height:1;display:block;white-space:nowrap;}
 .sb-cell .sp-big{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:1px;color:var(--acc);line-height:.85;display:block;}
@@ -133,7 +133,7 @@ html,body{width:100%;height:100dvh;color:var(--t1);
 .sb-cell .sp-med,.sb-cell .sp-big,.sb-cell .sp-lbl,#sp-cog-s,.msg-line,#safety-live,.ops-grade,#es-grade-big,.es-rank,.strip-act,.stg-light,.console-btn,
 /* v3.5.143 outline sweep · extend the hard dark outline to the remaining front-facing DARK-surface text (banner over the wall, next-wall popup, end-screen verdict) so every front-facing string is legible. Light-clipboard surfaces get a light halo above; the main menu is intentionally excluded. */
 #banner,#next-popup-badge,.es-verdict{text-shadow:-1px -1px 0 #06060a,1px -1px 0 #06060a,-1px 1px 0 #06060a,1px 1px 0 #06060a,0 0 5px rgba(0,0,0,.9);}
-.sb-cell .sp-lbl{font-size:12px;color:var(--t2);} /* v3.5.145 theme-aware (was hardcoded #c8c0b0 · ~1.2:1 on the light theme, only saved by the outline) */
+.sb-cell .sp-lbl{font-size:13px;color:var(--t2);} /* v3.5.145 theme-aware (was hardcoded #c8c0b0 · ~1.2:1 on the light theme, only saved by the outline) */
 #stats-panel #sp-time{color:var(--acc-ink);letter-spacing:1px;}   /* ELAPSED · hero */
 #stats-panel #sp-score{color:var(--acc-ink);}
 /* v3.5.34 COLOR PASS · pull the menu palette onto the scoreboard so it stops reading as a wall of --t1 white. Theme-aware vars keep contrast in light AND dark. Tunable: one semantic hue per metric. */
@@ -162,7 +162,7 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 .sp-big{font-family:'Bebas Neue',sans-serif;font-size:42px;letter-spacing:2px;
   color:var(--acc);line-height:1;display:block;}
 .sp-big.ok{color:var(--ok);}.sp-big.warn{color:var(--warn);}
-.sp-big.danger{color:var(--danger);animation:blink .5s infinite;}
+.sp-big.danger{color:var(--danger);animation:alarmText 1.6s ease-in-out infinite;}
 .sp-med{font-family:'Share Tech Mono',monospace;font-size:22px;font-weight:bold;
   color:var(--t1);display:block;line-height:1.2;}
 .sp-bar{height:6px;background:rgba(0,0,0,.35);border-radius:3px;overflow:hidden;
@@ -232,7 +232,7 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 .water-bottle .wb-tick{stroke:var(--wb-tick);stroke-width:1.2;}
 .water-bottle .wb-shine{fill:rgba(255,255,255,.35);}
 .water-bottle .wb-n{display:block;margin-top:4px;text-align:center;font-size:13px;font-weight:bold;letter-spacing:.06em;color:var(--wb-ink);}
-.water-bottle.small .wb-n{font-size:11px;}
+.water-bottle.small .wb-n{font-size:13px;}
 .water-bottle:hover .wb-glass{stroke-width:3;}
 .water-bottle:focus-visible{outline:2px solid var(--wb-line);outline-offset:3px;border-radius:6px;}
 .water-bottle.dry .wb-glass{stroke:var(--wb-dry);animation:waterPulse 1s infinite;}
@@ -243,7 +243,7 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 /* ── v3.5.37 BOTTOM CONSOLE · OPERATIONS / LINEHAUL / ADMIN collapsible drawers ── */
 #ops-console{display:flex;align-items:center;gap:6px;flex:none;}
 /* v3.5.144 CONTRAST FIX · the muted --t2 inside text collapsed against the dark outline + dark bg (I said: "outline and inside DO NOT contrast enough"). Bright cream fill now pops off both the outline and the panel. */
-.console-btn{font-family:'Share Tech Mono',monospace;font-size:12px;font-weight:bold;letter-spacing:.08em;
+.console-btn{font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;letter-spacing:.08em;
   text-transform:uppercase;color:#f6e6c4;background:#241a10;border:1px solid var(--border2);
   border-radius:6px;padding:5px 11px;cursor:pointer;white-space:nowrap;}
 .console-btn:hover{border-color:var(--acc);color:#ffdf9a;}
@@ -264,13 +264,13 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 .cd-body{padding:12px 14px;overflow-y:auto;flex:1;}
 .ops-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:9px;}
 .ops-cell{background:var(--bg3);border:1px solid var(--border);border-radius:7px;padding:9px 11px;}
-.ops-k{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--t2);
+.ops-k{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.08em;color:var(--t2);
   text-transform:uppercase;font-weight:bold;margin-bottom:3px;}
 .ops-v{font-family:'Share Tech Mono',monospace;font-size:21px;font-weight:bold;color:var(--t1);line-height:1;}
 .ops-v.ok{color:var(--ok-ink);}.ops-v.warn{color:var(--warn-ink);}.ops-v.danger{color:var(--danger-ink);}
 /* LINEHAUL drawer rows · bigger/more legible than the old board, my call */
 .cd-lh-row{display:flex;align-items:baseline;gap:9px;padding:7px 2px;border-bottom:1px solid var(--border);}
-.cd-lh-row .msg-src{flex:none;font-family:'Share Tech Mono',monospace;font-size:11px;font-weight:bold;
+.cd-lh-row .msg-src{flex:none;font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;
   letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:3px;
   background:#1d1510;border:1px solid rgba(224,150,46,.4);color:#f0d9a8;}
 /* 3.9.1006 solid chips: see-through dark over the light theme's light drawer measured 2.17 to 2.85:1 on the rendered
@@ -288,12 +288,12 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 .ops-verd{font-family:'Barlow Condensed',sans-serif;font-size:14px;color:var(--t2);line-height:1.3;margin-top:2px;}
 .ops-pts{font-family:'Share Tech Mono',monospace;font-size:24px;font-weight:bold;flex:none;}
 .ops-pts span{font-size:13px;color:var(--t3);}
-.ops-sec{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--acc-ink);text-transform:uppercase;font-weight:bold;margin:12px 0 7px;}
+.ops-sec{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;color:var(--acc-ink);text-transform:uppercase;font-weight:bold;margin:12px 0 7px;}
 .ops-sec.first{margin-top:0;}
 
 .crew-state{font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--t2);margin-bottom:7px;}
 
-.crew-msg{font-family:'Share Tech Mono',monospace;font-size:12px;margin-top:6px;min-height:15px;color:var(--t3);}
+.crew-msg{font-family:'Share Tech Mono',monospace;font-size:13px;margin-top:6px;min-height:15px;color:var(--t3);}
 .crew-msg.err{color:var(--danger-ink);} .crew-msg.ok{color:var(--ok-ink);} /* 4.0 text inks: --danger and --ok measured 3.94 and 2.56 on the crew card */
 .crew-cf-name{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1px;color:var(--acc-ink);text-align:center;margin:4px 0 10px;}
 .ov-data{position:fixed;inset:0;z-index:600;display:none;align-items:flex-start;justify-content:center;background:rgba(10,7,4,.55);overflow-y:auto;}/* v3.5.39 120->600 so the crew panel shows above the pause/menu (was buried); v3.5.131 scrollable so the bottom buttons are never clipped */
@@ -302,7 +302,7 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 @keyframes dataDrop{from{transform:translateY(-100%);}to{transform:translateY(0);}}
 .data-hdr{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:.06em;color:var(--acc-ink);margin-bottom:8px;}
 .data-p{font-family:'Barlow Condensed',sans-serif;font-size:14px;color:var(--t2);line-height:1.35;margin:0 0 14px;}
-.data-fld{display:block;font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--t2);margin-bottom:10px;} /* v3.5.145 was 10px/--t3 (sub-AA while typing) */
+.data-fld{display:block;font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.08em;color:var(--t2);margin-bottom:10px;} /* v3.5.145 was 10px/--t3 (sub-AA while typing) */
 .data-fld span{color:var(--t2);text-transform:none;letter-spacing:0;}
 .data-fld input{display:block;width:100%;margin-top:4px;padding:8px;background:var(--bg3);border:1px solid var(--edge);border-radius:6px;color:var(--t1);font-family:'Share Tech Mono',monospace;font-size:13px;}
 
@@ -439,7 +439,7 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
 /* Version / copyright footer */
 #sm-footer{
   position:absolute;bottom:14px;left:0;right:0;text-align:center;
-  font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;
+  font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;
   color:var(--t3);
 }
 /* v3.5.200 the menu is now the site's front door, so it carries the links the splash used to: pricing for
@@ -451,16 +451,16 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
    scrolls with the menu on short screens and cannot collide with the caption or the version footer. */
 #sm-links{
   position:relative;flex:none;margin:10px 0 0 18px;max-width:min(380px,94vw);
-  font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:1px;line-height:1.7;color:#ece5d8;
+  font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;line-height:1.7;color:#ece5d8;
   background:rgba(11,8,5,.88);border-radius:6px;padding:5px 12px;text-align:left;
 }
 #sm-links a{color:#ece5d8;text-decoration:underline;text-underline-offset:2px;}
-@media (max-width:640px){#sm-links{font-size:11px;letter-spacing:.5px;padding:4px 8px;}}
+@media (max-width:640px){#sm-links{font-size:13px;letter-spacing:.5px;padding:4px 8px;}}
 /* v3.5.43 MOBILE MENU · compact, semi-transparent cards so the (crispy) demo shows THROUGH instead of being blanketed; top-right cleared off the logo; briefing clipboard stretched a touch taller so its text stops clipping top/bottom. Desktop untouched. */
 @media (max-width:640px){
   #start-menu{background:linear-gradient(90deg,rgba(11,8,5,.92) 0%,rgba(11,8,5,.6) 52%,rgba(11,8,5,.1) 100%);padding:16px 0 22px;}
   #sm-topright{top:10px;right:10px;gap:6px;}
-  .sm-loginbtn{font-size:11px;letter-spacing:.4px;padding:6px 9px;}
+  .sm-loginbtn{font-size:13px;letter-spacing:.4px;padding:6px 9px;}
   .sm-iconbtn{font-size:18px;padding:6px 10px;}
   #sm-logo{margin:46px 0 10px 16px;}                    /* drop the logo below the top-right row so they never overlap */
   #sm-header-img{max-width:min(200px,52vw);}
@@ -472,13 +472,13 @@ body.cn-on #stats-panel #sp-placed{color:var(--sm-bright);}             /* MODE 
   .sm-card-ico{font-size:24px;width:30px;}
   .sm-card-name{font-size:clamp(20px,5.6vw,26px);letter-spacing:1px;}
   #ops-console{gap:4px;}
-  #ops-console .console-btn{font-size:11px;padding:5px 7px;letter-spacing:.02em;min-height:30px;} /* v3.5.145 #ops-console prefix so this wins over the later unified rule (media queries add no specificity) · restores the mobile compaction */
+  #ops-console .console-btn{font-size:13px;padding:5px 7px;letter-spacing:.02em;min-height:30px;} /* v3.5.145 #ops-console prefix so this wins over the later unified rule (media queries add no specificity) · restores the mobile compaction */
   #ops-console .console-btn .ci{margin-right:3px;}
   /* briefing clipboard: stretch taller + expand the writing area so the text never clips */
   #clipboard{aspect-ratio:1372/1420;background-size:100% 100%;width:min(560px,94vw);}
   #brief-body{top:26%;bottom:6%;left:8%;right:8%;overflow-y:auto;}
   .brief-title{font-size:clamp(18px,4.6vw,23px);}
-  .brief-rule-txt{font-size:clamp(12.5px,3.3vw,16px);line-height:1.22;}
+  .brief-rule-txt{font-size:clamp(13px,3.3vw,16px);line-height:1.22;}
   .brief-rule{margin-bottom:clamp(4px,1.2vw,8px);}
 }
 
@@ -518,14 +518,14 @@ body.m-portrait #to-principle-card{overflow-y:auto;}
   color:var(--ok-ink);line-height:1;display:block;
 }
 #to-sub{
-  font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1.5px;
+  font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1.5px;
   color:var(--t3);display:block;margin-top:3px;text-transform:uppercase;
 }
 
 /* Step counter */
 #to-status{
   flex-shrink:0;
-  font-family:'Share Tech Mono',monospace;font-size:11px;
+  font-family:'Share Tech Mono',monospace;font-size:13px;
   color:var(--acc-ink);font-weight:bold;letter-spacing:.8px;
   padding:8px 16px 6px;
   border-bottom:1px solid var(--border);
@@ -575,7 +575,7 @@ body.m-portrait #to-principle-card{overflow-y:auto;}
 .to-btn-exit{background:transparent;color:var(--t2);border-color:var(--edge);}
 .to-btn-exit:hover{border-color:var(--acc);color:var(--acc-ink);} /* 3.9.1009 --acc measured 2.44:1 on the light panel; --acc-ink is 6.37 there and the same #e0962e as before in the dark theme (7.42) */
 #to-exit-hint{
-  font-family:'Share Tech Mono',monospace;font-size:11px;
+  font-family:'Share Tech Mono',monospace;font-size:13px;
   color:var(--t3);letter-spacing:.8px;text-align:center;
 }
 
@@ -629,7 +629,7 @@ body.li-practice.cn-sheet #cn-left::before{content:'PRACTICE · NO CLOCK';flex:1
 
 /* ── SHIFT MODE SESSION HEADER BADGE ── */
 #shift-badge{
-  display:none;font-family:'Share Tech Mono',monospace;font-size:11px;
+  display:none;font-family:'Share Tech Mono',monospace;font-size:13px;
   color:var(--acc);letter-spacing:1px;font-weight:bold;
 }
 #shift-badge.vis{display:block;}
@@ -687,14 +687,14 @@ body.li-practice.cn-sheet #cn-left::before{content:'PRACTICE · NO CLOCK';flex:1
    heading/message #9fe3bd 12.9:1 · input text #eafff2 on #0f1f14 15.6:1 · input border #28b870 7.4:1 (non-text)
    button text #040f06 on #28b870 7.6:1 · disabled #eafff2 on #1d6b45 6.1:1 (solid colour, no opacity fade). */
 #np-sign{border-top:1px solid rgba(40,184,112,.35);border-bottom:1px solid rgba(40,184,112,.35);padding:8px 0;}
-.np-sign-hd{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:1.5px;color:#9fe3bd;}
+.np-sign-hd{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1.5px;color:#9fe3bd;}
 .np-sign-row{display:flex;gap:8px;justify-content:center;margin-top:6px;}
 #np-sign-in{width:88px;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:6px;
   background:#0f1f14;color:#eafff2;border:2px solid #28b870;border-radius:6px;padding:2px 6px;text-transform:uppercase;}
 #np-sign-btn{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1.5px;background:#28b870;color:#040f06;
   border:none;border-radius:6px;padding:6px 14px;cursor:pointer;}
 #np-sign-btn:disabled{background:#1d6b45;color:#eafff2;cursor:default;}
-#np-sign-msg{font-family:'Share Tech Mono',monospace;font-size:12px;color:#9fe3bd;min-height:15px;margin-top:5px;}
+#np-sign-msg{font-family:'Share Tech Mono',monospace;font-size:13px;color:#9fe3bd;min-height:15px;margin-top:5px;}
 
 #next-popup-badge{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1.5px;
   color:var(--ok);font-weight:bold;}/* v3.5.32 was 9px slop · now a real legible completion line */
@@ -714,19 +714,19 @@ body.li-practice.cn-sheet #cn-left::before{content:'PRACTICE · NO CLOCK';flex:1
 @keyframes mpfpulse{0%,100%{box-shadow:0 0 14px rgba(40,184,112,.45);transform:scale(1);}50%{box-shadow:0 0 26px 4px rgba(80,216,144,.85);transform:scale(1.06);}}
 /* v3.5.146 SEAL-READINESS METER · the win gate is two hidden conditions (height>=92% AND density>=35%); this shows both, filling to green so "tall but loose" is visible, not silent. */
 #seal-rdy{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:26;display:none;pointer-events:none;background:rgba(8,10,8,.82);border:1px solid var(--border2);border-radius:8px;padding:6px 11px 7px;min-width:214px;box-shadow:0 3px 12px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);}
-.sr-cap{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--t2);text-align:center;margin-bottom:5px;text-transform:uppercase;font-weight:bold;text-shadow:0 1px 2px #000;}
+.sr-cap{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;color:var(--t2);text-align:center;margin-bottom:5px;text-transform:uppercase;font-weight:bold;text-shadow:0 1px 2px #000;}
 .sr-cap.rdy{color:#5fe6b0;}.sr-cap.loose{color:#f0b84a;}
 .sr-row{display:flex;align-items:center;gap:7px;margin-top:3px;}
-.sr-lbl{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.4px;color:var(--t2);width:46px;font-weight:bold;text-align:right;}
+.sr-lbl{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.4px;color:var(--t2);width:46px;font-weight:bold;text-align:right;}
 .sr-track{flex:1;height:8px;border-radius:4px;background:rgba(0,0,0,.5);overflow:hidden;border:1px solid rgba(0,0,0,.5);}
 .sr-track i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c8791e,#e0a64e);transition:width .18s ease;border-radius:4px;}
 .sr-track i.sr-full{background:linear-gradient(90deg,#1f9d57,#3fd07f);}
-.sr-v{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--t1);width:34px;font-weight:bold;text-shadow:0 1px 2px #000;}
+.sr-v{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--t1);width:34px;font-weight:bold;text-shadow:0 1px 2px #000;}
 /* v3.5.146 PERSONAL-BEST ribbon on the end screen */
 #pb-ribbon{display:none;font-family:'Bebas Neue',sans-serif;font-size:21px;letter-spacing:2px;color:#1a1206;background:linear-gradient(180deg,#ffdf7a,#f0b428);border:1px solid #d89a1a;border-radius:6px;padding:8px 18px;box-shadow:0 0 24px rgba(240,180,40,.5);text-align:center;margin:2px auto 8px;animation:pbpop .4s ease;}
 @keyframes pbpop{from{transform:scale(.8);opacity:0;}to{transform:scale(1);opacity:1;}}
 /* v3.5.146 DAILY streak badge on the menu card */
-.sm-streak{display:inline-block;font-family:'Share Tech Mono',monospace;font-size:12px;font-weight:bold;letter-spacing:.5px;color:#ffb84a;background:#3a2410;border:1px solid rgba(224,150,46,.5);border-radius:20px;padding:2px 10px;margin-top:6px;text-shadow:0 1px 2px rgba(0,0,0,.5);}
+.sm-streak{display:inline-block;font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;letter-spacing:.5px;color:#ffb84a;background:#3a2410;border:1px solid rgba(224,150,46,.5);border-radius:20px;padding:2px 10px;margin-top:6px;text-shadow:0 1px 2px rgba(0,0,0,.5);}
 /* v3.5.147 anchored +N score tick (on the SCORE cell · never over the wall, per the v3.5.5 rule) */
 .score-pop{position:absolute;left:50%;top:-2px;transform:translateX(-50%);pointer-events:none;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;color:#5fe6a0;text-shadow:0 1px 3px #000,0 0 8px rgba(63,208,127,.6);opacity:0;white-space:nowrap;z-index:5;}
 .score-pop.go{animation:scorePop .8s ease-out;}
@@ -743,7 +743,7 @@ body.li-practice.cn-sheet #cn-left::before{content:'PRACTICE · NO CLOCK';flex:1
 @keyframes frPulse{0%,100%{box-shadow:0 0 0 0 rgba(132,224,166,0);}50%{box-shadow:0 0 0 3px rgba(132,224,166,.4),0 0 22px rgba(132,224,166,.35);}}
 /* 3.9.1001 the tag sits on its own line under TRAINING. Inline beside it, it squeezed the title to 26 px on a laptop
    and a phone and the word ran under the tag (measured: the title box 26 px wide, the tag 179 px). */
-.firstrun-tag{margin-top:6px;display:block;width:max-content;max-width:100%;line-height:1.3;white-space:nowrap;font-family:'Share Tech Mono',monospace;font-size:11px;font-weight:bold;letter-spacing:1px;color:#0e2018;background:linear-gradient(180deg,#8fe6ac,#4fbf7a);border-radius:20px;padding:3px 12px;}
+.firstrun-tag{margin-top:6px;display:block;width:max-content;max-width:100%;line-height:1.3;white-space:nowrap;font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;letter-spacing:1px;color:#0e2018;background:linear-gradient(180deg,#8fe6ac,#4fbf7a);border-radius:20px;padding:3px 12px;}
 
 /* ── PAUSE OVERLAY ── */
 #ov-pause{position:fixed;inset:0;z-index:300;display:none;flex-direction:column;
@@ -762,7 +762,7 @@ body.ctrl-edit #m-stick{outline:2px dashed var(--acc-bright);outline-offset:4px;
 body.ctrl-edit #ctrl-edit-bar{display:flex;}
 #ctrl-edit-bar .ce-hint{font-family:'Barlow Condensed',sans-serif;font-size:15px;color:var(--t2);line-height:1.3;}
 #ctrl-edit-bar .ce-row{display:flex;align-items:center;gap:12px;}
-#ctrl-edit-bar label{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--acc-bright);letter-spacing:1px;flex:none;}
+#ctrl-edit-bar label{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--acc-bright);letter-spacing:1px;flex:none;}
 #ctrl-edit-bar input[type=range]{flex:1;min-width:0;}
 #ce-done{background:var(--acc);color:#1a1006;border:none;border-radius:7px;padding:9px 22px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;cursor:pointer;flex:none;}
 body.m-portrait #root{max-width:none;}
@@ -813,14 +813,14 @@ body.m-portrait #ov-pause.vis ~ #root #stats-panel{left:0;}
 #fkeys-splash.gone{opacity:0;pointer-events:none;}
 #fkeys-splash .fk-mark{width:min(52vmin,320px);height:auto;color:#fff;opacity:0;animation:fkIn 1.15s cubic-bezier(.22,.9,.3,1) forwards;}
 @keyframes fkIn{0%{opacity:0;transform:scale(.9);filter:blur(8px);}40%{opacity:1;}100%{opacity:1;transform:scale(1);filter:blur(0);}}
-#fkeys-splash .fk-tag{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:4px;color:#808080;opacity:0;animation:fkTag .8s ease .5s forwards;}
+#fkeys-splash .fk-tag{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:4px;color:#808080;opacity:0;animation:fkTag .8s ease .5s forwards;}
 @keyframes fkTag{to{opacity:1;}}
 /* v3.5.151 OPEN DOOR (Rule-8 blocker) · Reduced Motion was only gating the JS juice (shake/particles, via juiceOn); the decorative CSS animations (button pulses, ribbon/score pops, banner slides, chute blink, first-run pulse) still fired. This kills looping + near-instants one-shots when the reduce-motion setting OR the OS prefers-reduced-motion is on. Canvas gameplay rendering (belt/wall) is JS rAF, untouched · only vestibular-trigger decoration stops. */
 body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important;}
 @media (prefers-reduced-motion: reduce){body *,body *::before,body *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;}}
 .pause-title{font-family:'Bebas Neue',sans-serif;font-size:56px;letter-spacing:8px;
   color:var(--acc);text-shadow:0 0 40px rgba(200,121,30,.3);text-align:center;}
-.pause-sub{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:2px;
+.pause-sub{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;
   color:var(--t2);text-align:center;}
 .pause-menu{display:flex;flex-direction:column;gap:8px;width:100%;max-width:280px;margin-top:6px;}
 .pmb{width:100%;padding:11px 0;border-radius:6px;cursor:pointer;
@@ -839,7 +839,7 @@ body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{an
 .pause-clip .pause-sub{color:#9a8a6c;}
 .pause-clip .pause-menu{max-width:300px;gap:4px;margin-top:0;}
 .pause-clip .pmb{font-size:14px;letter-spacing:1.5px;padding:6px 0;border-color:#cbbfa6;color:#3a2c1a;background:rgba(255,255,255,.55);}
-.pause-clip #fp-tip{padding:6px 9px;}.pause-clip .fp-tip-hdr{font-size:11px;margin-bottom:1px;}.pause-clip #fp-tip-h{font-size:14px;}.pause-clip #fp-tip-s{font-size:12.5px;line-height:1.28;}
+.pause-clip #fp-tip{padding:6px 9px;}.pause-clip .fp-tip-hdr{font-size:13px;margin-bottom:1px;}.pause-clip #fp-tip-h{font-size:14px;}.pause-clip #fp-tip-s{font-size:13px;line-height:1.28;}
 .pause-clip .pmb:hover{border-color:var(--acc);color:#6e3f08;} /* 3.9.1009 the clipboard is light in both themes: the dark theme's --acc-dim #b07820 measured 3.69:1 on the button, #6e3f08 is 8.61 */
 .pause-clip .pmb-resume{background:linear-gradient(180deg,var(--acc-bright),var(--acc));color:#2a1c08;border-color:var(--acc);}
 .pause-clip .pmb-resume:hover{filter:brightness(1.05);color:#2a1c08;}
@@ -881,20 +881,20 @@ body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{an
 .wu-head{border-bottom:2px solid #2a1c0e;padding-bottom:8px;margin-bottom:12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;}
 .wu-brand{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px;color:#2a1c0e;}
 .wu-brand b{color:#5a3306;} /* v3.5.212 the clipboard is gray aluminum: amber was 1.94:1, this is 5.3 */
-.wu-doc{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:2px;color:#8a1a1a;border:1px solid #c04a2a;padding:2px 7px;border-radius:3px;}
+.wu-doc{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;color:#8a1a1a;border:1px solid #c04a2a;padding:2px 7px;border-radius:3px;}
 .wu-meta{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-bottom:14px;}
 .wu-meta div{display:flex;flex-direction:column;}
-.wu-meta span{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;color:#3f3020;} /* v3.5.152 (Letterman) 9px->11px + darker */
+.wu-meta span{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;color:#3f3020;} /* v3.5.152 (Letterman) 9px->11px + darker */
 .wu-meta b{font-size:16px;color:#2a1c0e;word-break:break-all;}
-.wu-inf-lbl,.wu-why-lbl{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#8a1a1a;margin-bottom:3px;}
+.wu-inf-lbl,.wu-why-lbl{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1.5px;color:#8a1a1a;margin-bottom:3px;}
 .wu-why-lbl{color:#3f3020;margin-top:14px;}
 .wu-inf{font-family:'Bebas Neue',sans-serif;font-size:23px;letter-spacing:1px;color:#8a1a1a;line-height:1.05;}
 .wu-why{font-size:16px;line-height:1.42;color:#3a2c1a;}
 .wu-ack{margin-top:18px;border-top:1px dashed #c8b898;padding-top:12px;}
-.wu-ack span{display:block;font-family:'Share Tech Mono',monospace;font-size:11px;color:#3f3020;margin-bottom:10px;line-height:1.45;} /* v3.5.152 (Letterman) 10px->11px + darker */
+.wu-ack span{display:block;font-family:'Share Tech Mono',monospace;font-size:13px;color:#3f3020;margin-bottom:10px;line-height:1.45;} /* v3.5.152 (Letterman) 10px->11px + darker */
 .wu-ack button{width:100%;padding:13px;border:none;border-radius:6px;cursor:pointer;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:#1a0f04;background:linear-gradient(180deg,#f3b64a,#e0902e);box-shadow:0 3px 0 #a9661a;}
 .wu-ack button:active{transform:translateY(2px);box-shadow:0 1px 0 #a9661a;}
-.pause-hint{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;
+.pause-hint{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;
   color:var(--t3);text-align:center;margin-top:4px;}
 /* v3.5.7: COACH card inside the pause overlay (overrides the old right-panel flex:1 layout) */
 #ov-pause #fp-tip{flex:none;width:100%;max-width:340px;margin-top:14px;padding:12px 16px;
@@ -949,8 +949,8 @@ body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{an
 .es-headline{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:560px;margin:4px 0 10px;}
 .esh{background:rgba(18,14,8,.9);border:1px solid var(--border2);border-radius:8px;padding:12px 8px;text-align:center;}
 .esh-v{display:block;font-family:'Bebas Neue',sans-serif;font-size:33px;line-height:1;color:var(--acc);letter-spacing:1px;}
-.esh-l{display:block;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--t2);text-transform:uppercase;letter-spacing:.5px;margin-top:6px;}
-.es-toggle{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:1px;color:var(--t2);background:transparent;border:1.5px solid var(--border2);border-radius:6px;padding:8px 18px;cursor:pointer;margin-bottom:10px;}
+.esh-l{display:block;font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--t2);text-transform:uppercase;letter-spacing:.5px;margin-top:6px;}
+.es-toggle{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;color:var(--t2);background:transparent;border:1.5px solid var(--border2);border-radius:6px;padding:8px 18px;cursor:pointer;margin-bottom:10px;}
 .es-toggle:hover{border-color:var(--acc);color:var(--acc);}
 @media(max-width:520px){.es-headline{grid-template-columns:repeat(2,1fr);}.esh-v{font-size:28px;}}
 .end-act.primary .ea-d{color:rgba(10,6,0,.72);}
@@ -960,7 +960,7 @@ body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{an
 #ov-tutdone.vis,#ov-practice.vis{display:flex;}
 .tutdone-card{background:#f5f0e8;color:#2a1c0a;border-radius:10px;max-width:460px;width:100%;max-height:94vh;overflow-y:auto;padding:22px 22px 20px;box-shadow:0 18px 48px rgba(0,0,0,.6);}
 .td-hdr{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;color:#1a1206;}
-.td-badge{font-family:'Share Tech Mono',monospace;font-size:12px;border:1.5px solid #b23b2e;color:#b23b2e;border-radius:4px;padding:2px 7px;vertical-align:middle;margin-left:6px;letter-spacing:1px;}
+.td-badge{font-family:'Share Tech Mono',monospace;font-size:13px;border:1.5px solid #b23b2e;color:#b23b2e;border-radius:4px;padding:2px 7px;vertical-align:middle;margin-left:6px;letter-spacing:1px;}
 .td-sub{font-family:'Barlow Condensed',sans-serif;font-size:16px;color:#5a4a30;line-height:1.35;margin:8px 0 14px;}
 .td-list{margin-bottom:14px;}
 .tdl-row{display:flex;align-items:center;gap:10px;padding:5px 0;border-bottom:1px dashed #d8ccb2;}
@@ -984,24 +984,24 @@ body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{an
 #panic-wrap.vis{display:block;}
 #panic-bg{height:5px;background:rgba(20,14,8,.6);border-radius:3px;border:1px solid rgba(255,140,0,.2);overflow:hidden;}
 #panic-fill{height:100%;background:linear-gradient(90deg,#d48020,#cc3820);border-radius:3px;transition:width .5s linear;}
-#panic-lbl{font-family:'Share Tech Mono',monospace;font-size:11px;color:#e86020;
+#panic-lbl{font-family:'Share Tech Mono',monospace;font-size:13px;color:#e86020;
   letter-spacing:.8px;text-align:center;margin-top:2px;text-transform:uppercase;font-weight:bold;}
 
 /* Watermark */
 #zw{position:fixed;bottom:3px;right:6px;font-family:'Share Tech Mono',monospace;
-  font-size:11px;color:rgba(42,32,24,.16);letter-spacing:1px;pointer-events:none;z-index:1;}
+  font-size:13px;color:rgba(42,32,24,.16);letter-spacing:1px;pointer-events:none;z-index:1;}
 
 /* Footer conveyor */
 #footer{flex-shrink:0;background:var(--bg2);border-top:1px solid var(--border2);padding:3px 6px 3px;z-index:10;}
 #conv-header{display:flex;align-items:center;justify-content:space-between;padding:0 2px 2px;}
 body.m-portrait #conv-header{flex-wrap:wrap;row-gap:6px;justify-content:center;} /* v3.5.145 on a narrow phone the no-wrap strip (chute/BREAK JAM/WATER/NC/SM/safety/FLAG/ROT) overflowed + crushed the dispatch line; wrap it instead of clipping */
-.conv-lbl{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.7px;color:var(--t2);text-transform:uppercase;font-weight:bold;}
+.conv-lbl{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.7px;color:var(--t2);text-transform:uppercase;font-weight:bold;}
 #rot-btn{background:var(--acc);border:1.5px solid var(--acc-bright);
   color:#1c1206;font-family:'Bebas Neue',sans-serif;font-size:17px;font-weight:bold;
   letter-spacing:1.5px;padding:5px 16px;border-radius:6px;cursor:pointer;} /* v3.5.145 17px/1.5px = one size for every strip action */
 .bj-btn{background:var(--acc);border:1.5px solid var(--acc-bright);color:#1c1206;font-family:'Bebas Neue',sans-serif;font-size:17px;font-weight:bold;letter-spacing:1.5px;padding:5px 14px;border-radius:4px;cursor:pointer;}
 .bj-btn.bj-warn{background:var(--warn);border-color:#e8a020;color:#1c1206;animation:bjpulse 1s ease-in-out infinite;}
-.bj-btn.bj-crit{background:var(--danger);border-color:#ff5a36;color:#fff;animation:bjblink .5s steps(2) infinite;}
+.bj-btn.bj-crit{background:#c4321a;border-color:#ff5a36;color:#fff;animation:alarmBg 1.6s ease-in-out infinite;} /* 3.9.1014 white on #c4321a 5.5:1 (on --danger it was 3.7:1 at 17px) */
 /* v3.5.73 WATER + THROW live in the bottom control strip now */
 .strip-act{font-family:'Bebas Neue',sans-serif;font-size:17px;font-weight:bold;letter-spacing:1.5px;padding:5px 13px;border-radius:4px;cursor:pointer;border:1px solid;white-space:nowrap;}
 .strip-act.sa-water{background:#123a4a;color:#bfe4ff;}
@@ -1015,36 +1015,41 @@ body.m-portrait #conv-header{flex-wrap:wrap;row-gap:6px;justify-content:center;}
 .console-btn:hover,.strip-act:hover,.bj-btn:hover,#rot-btn:hover{border-color:var(--btn-line);filter:brightness(1.12);}
 .console-btn.on{border-color:var(--btn-line);}
 @keyframes bjpulse{0%,100%{transform:scale(1);}50%{transform:scale(1.05);}}
-@keyframes bjblink{0%{opacity:1;}50%{opacity:.4;}}
+/* 3.9.1014 ALARMS: dull red swelling to an intense red and back, 1.6s a cycle, never a hard on/off (his call: "dull to
+   intense, soft to bright"). Reduced Motion (the setting or the system) holds them at the intense red. */
+@keyframes alarmBg{0%,100%{background-color:#7a1f12;border-color:#a8321c;box-shadow:0 0 0 rgba(255,90,54,0);}50%{background-color:#c4321a;border-color:#ff5a36;box-shadow:0 0 14px rgba(255,90,54,.7);}}
+@keyframes alarmLight{0%,100%{background-color:#7a1f12;box-shadow:0 0 2px rgba(255,90,54,.3);}50%{background-color:var(--danger);box-shadow:0 0 14px var(--danger);}}
+@keyframes alarmEdge{0%,100%{border-color:#7a1f12;box-shadow:0 0 0 rgba(255,90,54,0);}50%{border-color:#ff5a36;box-shadow:0 0 10px rgba(255,90,54,.6);}}
+@keyframes alarmText{0%,100%{text-shadow:0 0 0 rgba(255,90,54,0);}50%{text-shadow:0 0 12px rgba(255,90,54,.85);}}
 /* v3.5.160 HIGH #14: theme VARS (so the colorblind data-cb remap actually reaches the light) + a GLYPH cue so state never rides color alone */
 .chute-light{width:14px;height:14px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none;background:var(--ok);box-shadow:0 0 8px var(--ok);font:bold 9px 'Share Tech Mono',monospace;color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.85);}
 .chute-light.cl-ok{background:var(--ok);box-shadow:0 0 8px var(--ok);}
 .chute-light.cl-ok::after{content:'✓';}
 .chute-light.cl-warn{background:var(--warn);box-shadow:0 0 9px var(--warn);}
 .chute-light.cl-warn::after{content:'!';}
-.chute-light.cl-crit{background:var(--danger);box-shadow:0 0 12px var(--danger);animation:bjblink .5s steps(2) infinite;}
+.chute-light.cl-crit{background:var(--danger);box-shadow:0 0 12px var(--danger);animation:alarmLight 1.6s ease-in-out infinite;}
 .chute-light.cl-crit::after{content:'✕';}
 /* v3.4.12 NC/SMALLS pie-chart lights + wheel HUD */
 /* v3.5.112 NC/staging pill sized to match the strip buttons (was tiny 11px = "different game") */
 .stg-light{display:inline-flex;align-items:center;gap:6px;cursor:pointer;padding:6px 11px;min-height:34px;border-radius:6px;background:#1c1410;border:2px solid var(--btn-line);font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;color:#e8d6b0;user-select:none;} /* v3.5.145 pulled into the unified --btn-line outline system + strip height */
 .stg-light b{color:var(--acc-bright);font-weight:bold;letter-spacing:.5px;font-size:14px;}
 .stg-pie{width:20px;height:20px;border-radius:50%;background:conic-gradient(#1f9d57 0%, rgba(255,255,255,.13) 0);border:1px solid rgba(0,0,0,.35);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
-.stg-light.s-crit{border-color:#c23a1a;animation:bjblink .5s steps(2) infinite;}
+.stg-light.s-crit{border-color:#c23a1a;animation:alarmEdge 1.6s ease-in-out infinite;}
 #ov-staging{position:fixed;inset:0;z-index:400;display:none;pointer-events:none;}
 #ov-staging.vis{display:block;}
 .stg-wheel{position:fixed;left:50%;bottom:112px;width:0;height:0;pointer-events:none;}
 /* v3.5.113 MOBILE GAME-BREAKER FIX: at bottom:112 the staging fan (±162px) overlapped BOTH bottom-corner controls · the left d-pad/stick (blocked the DOWN button) and the right DROP/ROT. Raise the anchor above the control stack (d-pad tops at ~256px) so tiles fan in clear space; the wall stays tappable between them. */
 body.m-portrait .stg-wheel{bottom:288px;}
 .stg-tiles{position:absolute;left:0;top:0;}
-.stg-tile{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;width:58px;height:54px;border-radius:50% 50% 9px 9px/64% 64% 9px 9px;border:1px solid rgba(200,121,30,.5);background:rgba(24,16,9,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--t1);text-align:center;line-height:1.1;box-shadow:0 3px 14px rgba(0,0,0,.55);} /* v3.5.145 9px->11px: this is tapped mid-game */
+.stg-tile{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;width:58px;height:54px;border-radius:50% 50% 9px 9px/64% 64% 9px 9px;border:1px solid rgba(200,121,30,.5);background:rgba(24,16,9,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--t1);text-align:center;line-height:1.1;box-shadow:0 3px 14px rgba(0,0,0,.55);} /* v3.5.145 9px->11px: this is tapped mid-game */
 .stg-tile:hover{border-color:var(--acc-bright);}
 .stg-tile.sel{border-color:var(--teal-bright);box-shadow:0 0 0 2px var(--teal),0 3px 14px rgba(0,0,0,.55);background:rgba(16,34,30,.97);}
 .stg-tile .d{font-size:14px;font-weight:bold;color:var(--acc-bright);}
 /* v3.5.114 touch-friendly bag break: a tappable chip replaces the impossible-on-mobile double-click */
-.stg-brk{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:1px;color:#0d0805;background:var(--acc-bright);border:1.5px solid #7a4a12;border-radius:6px;padding:4px 10px;box-shadow:0 2px 7px rgba(0,0,0,.55);pointer-events:auto;cursor:pointer;z-index:2;}
+.stg-brk{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:1px;color:#0d0805;background:var(--acc-bright);border:1.5px solid #7a4a12;border-radius:6px;padding:4px 10px;box-shadow:0 2px 7px rgba(0,0,0,.55);pointer-events:auto;cursor:pointer;z-index:2;}
 .stg-brk:active{background:#fff;}
 .stg-sep{cursor:pointer;padding:6px 12px;min-height:24px;border-radius:6px;background:rgba(200,121,30,.16);border:2px solid var(--btn-line);font-family:'Bebas Neue',sans-serif;letter-spacing:1.5px;color:var(--acc-bright);font-size:13px;white-space:nowrap;}
-.stg-sep::after{content:' ✕';color:var(--t2);font-family:monospace;font-size:11px;}
+.stg-sep::after{content:' ✕';color:var(--t2);font-family:monospace;font-size:13px;}
 /* v3.5.206 SPECIAL HANDLING plate (my design: a big white, red candy-striped hazmat-looking button). Black words on a
    solid white plate inside a red and white stripe border. Full = a red count chip and a ring, never an opacity blink
    (the old pill's blink dropped its label to 1.36:1). #0d0d0d on #fff = 19.4:1; white on #0d0d0d = 19.4:1; on #a00d24 = 8.2:1. */
@@ -1087,7 +1092,7 @@ body.m-portrait #ov-staging .stg-sep{bottom:404px;max-width:92vw;white-space:nor
 body.cn-on #cn-left,body.cn-on #cn-right{display:flex;flex-direction:column;}
 #cn-left *,#cn-right *{box-sizing:border-box;}
 #cn-left kbd,#cn-right kbd{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:calc(var(--u)*24);height:calc(var(--u)*24);
-  padding:0 calc(var(--u)*5);border:2px solid currentColor;border-radius:5px;font:700 calc(var(--u)*15)/1 'Share Tech Mono',monospace;letter-spacing:0;}
+  padding:0 calc(var(--u)*5);border:2px solid currentColor;border-radius:5px;font:700 max(13px,calc(var(--u)*15))/1 'Share Tech Mono',monospace;letter-spacing:0;}
 /* the bottle is the one WATER control; the strip is emptied and kept at full width with zero height (resize() reads its width) */
 body.cn-on #water-side,body.cn-on #stg-bag{display:none!important;}
 body.cn-on #root{max-width:none;box-shadow:none;}
@@ -1104,7 +1109,7 @@ body.cn-on #footer{height:0;min-height:0;padding:0;border:0;overflow:hidden;flex
 #cn-right .sr-cap.rdy{color:#5fe6b0;}#cn-right .sr-cap.loose{color:#f0b84a;}
 #cn-right .sr-row{gap:calc(var(--u)*10);margin-top:calc(var(--u)*7);}
 #cn-right .sr-lbl{font:700 calc(var(--u)*16)/1 'Share Tech Mono',monospace;color:var(--t2);width:calc(var(--u)*64);text-align:left;text-shadow:none;}
-#cn-right .sr-track{height:calc(var(--u)*14);border-radius:7px;background:#0b0805;border:1px solid #6a5232;}
+#cn-right .sr-track{height:max(13px,calc(var(--u)*14));border-radius:7px;background:#0b0805;border:1px solid #6a5232;}
 #cn-right .sr-v{font:700 calc(var(--u)*18)/1 'Share Tech Mono',monospace;color:var(--t1);width:calc(var(--u)*50);text-align:right;text-shadow:none;}
 .cn-seal{min-height:calc(var(--u)*92);}
 .cn-seal:has(#seal-rdy[style*="none"])::after{content:'Seal meter. It starts with your first box.';display:block;font:600 calc(var(--u)*17)/1.25 'Barlow Condensed',sans-serif;color:var(--t2);}
@@ -1123,12 +1128,12 @@ body.cn-cols #stg-nc .sh-key{order:6;display:inline-flex;color:#111;}
 
 .cn-tile{position:relative;min-width:0;height:calc(var(--u)*62);border-radius:8px;display:flex;align-items:center;justify-content:center;padding:0;margin:0;font:inherit;overflow:hidden;}
 
-.cn-tile.open{border:2px dashed #6a5232;background:#1a130d;color:var(--cn-tape);font:700 calc(var(--u)*14)/1 'Share Tech Mono',monospace;}
+.cn-tile.open{border:2px dashed #6a5232;background:#1a130d;color:var(--cn-tape);font:700 max(13px,calc(var(--u)*14))/1 'Share Tech Mono',monospace;}
 
 .cn-tile.full{cursor:pointer;background:#ffffff;border:2px solid #111;}
 
 .cn-tile canvas{position:relative;display:block;pointer-events:none;}
-.cn-tile .cn-dim{position:absolute;right:4px;bottom:3px;font:700 calc(var(--u)*14)/1 'Share Tech Mono',monospace;color:#ffffff;background:#111;border-radius:4px;padding:2px 5px;}
+.cn-tile .cn-dim{position:absolute;right:4px;bottom:3px;font:700 max(13px,calc(var(--u)*14))/1 'Share Tech Mono',monospace;color:#ffffff;background:#111;border-radius:4px;padding:2px 5px;}
 .cn-tile.sel{box-shadow:0 0 0 3px #ffd400;}
 .cn-tile.full:hover{box-shadow:0 0 0 3px var(--acc-bright);}
 .cn-tile:focus-visible{outline:3px solid #2f7de1;outline-offset:2px;}
@@ -1154,7 +1159,7 @@ body.cn-cols #cn-right #water-bottle{display:grid;grid-template-columns:auto 1fr
 .cn-chute{display:flex;align-items:center;gap:calc(var(--u)*10);min-height:calc(var(--u)*52);}
 .cn-chute .cn-chute-t{font:400 calc(var(--u)*21)/1 'Bebas Neue',sans-serif;letter-spacing:.08em;color:var(--t2);}
 #cn-right .cn-chute .conv-lbl{display:flex;align-items:center;gap:calc(var(--u)*10);flex:1;}
-#cn-right #chute-light{width:calc(var(--u)*24);height:calc(var(--u)*24);font-size:calc(var(--u)*14);}
+#cn-right #chute-light{width:calc(var(--u)*24);height:calc(var(--u)*24);font-size:max(13px,calc(var(--u)*14));}
 #cn-right #breakjam-btn{flex:1;min-height:calc(var(--u)*40);font-size:calc(var(--u)*21);text-shadow:none;}
 #cn-right .cn-chute .conv-lbl:has(#breakjam-btn[style*="none"])::after{content:'BELT FLOWING';font:700 calc(var(--u)*17)/1 'Share Tech Mono',monospace;color:var(--t1);}
 /* the score card (WALL HEIGHT and PACK live in the seal card, so cells 7 and 8 go) */
@@ -1187,7 +1192,7 @@ body.cn-cols #cn-right #water-bottle{display:grid;grid-template-columns:auto 1fr
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;}
 .cn-ops{display:flex;align-items:center;gap:calc(var(--u)*8);flex-wrap:wrap;}
 #cn-right #ops-console,#cn-left #ops-console{gap:calc(var(--u)*8);}
-#cn-right .console-btn,#cn-left .console-btn{min-height:max(40px,calc(var(--u)*44));font-size:max(14px,calc(var(--u)*15));padding:0 calc(var(--u)*12);text-shadow:none;}
+#cn-right .console-btn,#cn-left .console-btn{min-height:max(40px,calc(var(--u)*44));font-size:max(14px,max(13px,calc(var(--u)*15)));padding:0 calc(var(--u)*12);text-shadow:none;}
 /* =================== COLS (landscape) =================== */
 body.cn-cols{--u:clamp(.82px,.1302vh,1.35px);}
 body.cn-cols #cn-left,body.cn-cols #cn-right{position:fixed;top:12px;bottom:12px;z-index:40;width:var(--cn-w,380px);gap:calc(var(--u)*10);
@@ -1210,7 +1215,7 @@ body.cn-sheet{--u:1px;}
 body.cn-sheet #cn-left{flex-direction:row;align-items:center;gap:6px;flex:none;height:48px;padding:3px 56px 3px 6px;background:var(--cn-face);border-bottom:2px solid #533a12;}
 body.cn-sheet #cn-left #stats-panel{display:flex!important;flex:1;gap:5px;min-width:0;}
 body.cn-sheet #cn-left .sb-cell{padding:2px 7px;gap:2px;flex:1 1 0;min-width:0;}
-body.cn-sheet #cn-left .sb-cell .sp-lbl{font-size:11px;letter-spacing:.04em;}
+body.cn-sheet #cn-left .sb-cell .sp-lbl{font-size:13px;letter-spacing:.04em;}
 body.cn-sheet #cn-left .sb-cell .sp-med,body.cn-sheet #cn-left .sb-cell .sp-big{font:700 19px/1 'Share Tech Mono',monospace;letter-spacing:0;}
 body.cn-sheet #cn-left .sb-cell:nth-child(1),body.cn-sheet #cn-left .sb-cell:nth-child(2),body.cn-sheet #cn-left .sb-cell:nth-child(4),
 body.cn-sheet #cn-left .sb-cell:nth-child(5),body.cn-sheet #cn-left .sb-cell:nth-child(7),body.cn-sheet #cn-left .sb-cell:nth-child(9){display:none;}
@@ -1255,9 +1260,9 @@ body.m-portrait.cn-sheet.m-armed:not(.ctrl-dpad) #m-stick{left:16px!important;bo
 body.m-portrait.cn-sheet.m-armed.ctrl-dpad #m-dpad{left:16px!important;bottom:8px!important;}
 body.m-portrait.cn-sheet.m-armed #m-drop{right:14px;bottom:14px;min-width:124px;}
 body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
-.stg-empty{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);white-space:nowrap;color:var(--t3);font-size:12px;background:rgba(20,14,9,.95);padding:6px 12px;border-radius:6px;pointer-events:auto;}
+.stg-empty{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);white-space:nowrap;color:var(--t3);font-size:13px;background:rgba(20,14,9,.95);padding:6px 12px;border-radius:6px;pointer-events:auto;}
 
-@keyframes blink{0%,100%{opacity:1;}50%{opacity:.2;}}
+/* 3.9.1014 the old blink keyframes left with the alarm change */
 @keyframes lockinPop{0%{transform:scale(.4);opacity:0;}60%{transform:scale(1.12);}100%{transform:scale(1);opacity:1;}}
 
 /* ── BRIEFING CLIPBOARD ── */
@@ -1279,7 +1284,7 @@ body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
 .brief-rule{display:flex;gap:8px;margin-bottom:clamp(2px,0.5vw,4px);align-items:baseline;} /* v3.5.84 tightened for 9 rules + why-lines; 10 rules since v3.5.213 */
 .brief-rule-num{font-family:'Bebas Neue',sans-serif;font-size:clamp(14px,2.7vw,17px);color:#5a3306;
   line-height:1;flex-shrink:0;min-width:14px;}
-.brief-rule-txt{font-family:'Barlow Condensed',sans-serif;font-size:clamp(12px,2.3vw,14px);font-weight:600;
+.brief-rule-txt{font-family:'Barlow Condensed',sans-serif;font-size:clamp(13px,2.3vw,14px);font-weight:600;
   letter-spacing:.3px;color:#2a1c0e;line-height:1.12;}
 .brief-rule-txt b{color:#5a3306;} /* v3.5.213 the pre-sort is printed on the gray clipboard: amber was 2.6 to 3.1:1 */
  /* v3.5.84 the "why" detail line */
@@ -1296,7 +1301,7 @@ body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
   
   .brief-rule{margin-bottom:2px;}
   .brief-rule-num{font-size:clamp(13px,2.1vh,16px);}
-  .brief-rule-txt{font-size:clamp(11px,1.75vh,13px);line-height:1.1;}
+  .brief-rule-txt{font-size:clamp(13px,1.75vh,13px);line-height:1.1;}
   
 }
 #brief-cta-row{display:flex;align-items:center;justify-content:center;margin-top:16px;flex:none;}
@@ -1305,12 +1310,12 @@ body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
   padding:11px 26px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.45);}
 #brief-cta:hover{filter:brightness(1.1);}
 #brief-legal{max-width:560px;margin:12px auto 0;font-family:'Share Tech Mono',monospace;
-  font-size:11px;color:var(--t2);line-height:1.5;text-align:center;padding:0 10px;flex:none;} /* v3.5.213 on the page, not the clipboard: theme ink */
+  font-size:13px;color:var(--t2);line-height:1.5;text-align:center;padding:0 10px;flex:none;} /* v3.5.213 on the page, not the clipboard: theme ink */
 #brief-legal a{color:var(--acc-ink);}
 /* v3.5.213 the rule list scrolls on short screens; this says so, so the last rules are never missed */
 /* v3.5.214 the clock rule, once, under the ten rules */
-.brief-ladder{font-family:'Barlow Condensed',sans-serif;font-size:clamp(12px,1.9vw,14px);font-weight:600;color:#3f3020;line-height:1.2;margin-top:clamp(4px,1vw,8px);border-top:1px solid rgba(63,48,32,.35);padding-top:clamp(3px,.8vw,6px);}
-#brief-more{position:absolute;left:8%;right:8%;bottom:1%;text-align:center;font-family:'Share Tech Mono',monospace;font-size:12px;font-weight:bold;letter-spacing:1px;color:#3f3020;visibility:hidden;pointer-events:none;}
+.brief-ladder{font-family:'Barlow Condensed',sans-serif;font-size:clamp(13px,1.9vw,14px);font-weight:600;color:#3f3020;line-height:1.2;margin-top:clamp(4px,1vw,8px);border-top:1px solid rgba(63,48,32,.35);padding-top:clamp(3px,.8vw,6px);}
+#brief-more{position:absolute;left:8%;right:8%;bottom:1%;text-align:center;font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;letter-spacing:1px;color:#3f3020;visibility:hidden;pointer-events:none;}
 
 /* ── COMMENTARY OVERLAY (v2.0.3) ── */
 /* Replaces fp-tip routing for all visible commentary.                    */
@@ -1346,7 +1351,7 @@ body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
   animation:lockinPop .34s cubic-bezier(.22,1,.36,1) forwards;}
 #tf-word{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,5vw,50px);
   letter-spacing:4px;color:#3dff86;line-height:1;text-shadow:0 2px 5px rgba(0,0,0,.9);}
-#tf-sub{font-family:'Share Tech Mono',monospace;font-size:11px;
+#tf-sub{font-family:'Share Tech Mono',monospace;font-size:13px;
   letter-spacing:2px;color:#fff;text-align:center;opacity:.92;}
 /* ── SETTINGS OVERLAY (v2.1.24) ── */
 #settings-overlay{
@@ -1372,12 +1377,12 @@ body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
 #set-body{padding:6px 20px 16px;}
 .set-section{padding:14px 0 12px;border-bottom:1px solid var(--border);}
 .set-section:last-child{border-bottom:none;}
-.set-sec-title{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:2.5px;
+.set-sec-title{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2.5px;
   color:var(--acc-ink);text-transform:uppercase;font-weight:bold;margin-bottom:12px;}
 .set-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:12px;}
 .set-row:last-child{margin-bottom:0;}
 .set-lbl{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;color:var(--t1);line-height:1.15;}
-.set-lbl small{display:block;font-family:'Share Tech Mono',monospace;font-size:11px;
+.set-lbl small{display:block;font-family:'Share Tech Mono',monospace;font-size:13px;
   font-weight:400;letter-spacing:.4px;color:var(--t2);margin-top:3px;text-transform:none;} /* v3.5.145 was 10px/--t3 (sub-AA) */
 .set-seg{display:flex;border:1.5px solid var(--border2);border-radius:6px;overflow:hidden;flex-shrink:0;}
 .set-seg-btn{font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;letter-spacing:1px;
@@ -1393,9 +1398,9 @@ body.m-portrait.cn-sheet.m-armed #m-rot{right:150px;bottom:14px;}
 .set-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;
   background:var(--acc);border:2px solid var(--bg2);cursor:pointer;}
 .set-range::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--acc);border:2px solid var(--bg2);cursor:pointer;}
-.set-note{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.5px;
+.set-note{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.5px;
   color:var(--t3);line-height:1.5;margin-top:8px;font-style:italic;}
-.set-foot{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;
+.set-foot{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;
   color:var(--t3);text-align:center;padding:12px 0 2px;}
 /* Reduced-motion: kill CSS animations/transitions (the canvas render loop is unaffected) */
 body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{
@@ -1432,7 +1437,7 @@ body[data-txt="lg"] #cmt-overlay{font-size:clamp(18px,3vw,27px);}
 body[data-txt="lg"] #banner{font-size:clamp(20px,3.6vw,32px);}
 body[data-txt="xl"] #cmt-overlay{font-size:clamp(22px,3.8vw,33px);}
 body[data-txt="xl"] #banner{font-size:clamp(24px,4.4vw,38px);}
-body[data-txt="lg"] .stg-tile{font-size:12px;}
+body[data-txt="lg"] .stg-tile{font-size:13px;}
 body[data-txt="xl"] .stg-tile{font-size:13px;}
 
 /* Colorblind palettes (v2.1.26) · status colors remapped per type; hazmat placards are
@@ -1481,7 +1486,7 @@ body[data-cb="trit"]{
 #nextup-list{display:flex;flex-direction:column;gap:3px;}
 .nu-row{display:flex;align-items:baseline;gap:5px;font-family:'Share Tech Mono',monospace;}
 .nu-row.nu-empty{opacity:.38;}
-.nu-n{font-size:12px;color:var(--t3);width:13px;flex:none;}
+.nu-n{font-size:13px;color:var(--t3);width:13px;flex:none;}
 .nu-name{font-size:15px;font-weight:bold;color:var(--t1);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .nu-dim{font-size:14px;color:var(--acc);flex:none;}
 .nu-stage{margin-top:8px;font-family:'Share Tech Mono',monospace;font-size:14px;color:var(--t2);letter-spacing:.5px;}
@@ -1495,20 +1500,20 @@ body[data-cb="trit"]{
 
 #ov-leaderboard.vis{display:flex;}
 /* v3.5.13 LEADERBOARD board rows · dark on the cream clipboard card */
-.lb-tabline{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:1px;color:#4a3a22;margin:0 0 6px;font-weight:bold;}
+.lb-tabline{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;color:#4a3a22;margin:0 0 6px;font-weight:bold;}
 .lb-board{font-family:'Share Tech Mono',monospace;font-size:14px;margin-bottom:14px;}
 
 .lb-empty{color:#4f4230;font-style:italic;padding:10px 4px;}
-.lb-note{font-family:'Share Tech Mono',monospace;font-size:11px;color:#a08b6a;line-height:1.5;margin-top:6px;border-top:1px dashed #d8cdb4;padding-top:8px;}
+.lb-note{font-family:'Share Tech Mono',monospace;font-size:13px;color:#a08b6a;line-height:1.5;margin-top:6px;border-top:1px dashed #d8cdb4;padding-top:8px;}
 #ov-leaderboard .lb-note{color:#3f3020;border-top-color:#8a7a5c;} /* 4.0 the notes sit on the gray clipboard art: #a08b6a measured 1.58:1 there, #3f3020 is the clipboard ink */
 /* v3.5.104 THE HALL LEDGER · World-Board fame cards + medal rows, cream-paper style (v3.5.205 shame removed) */
 
 .lb-crow,.lb-hrow{display:grid;grid-template-columns:22px 1fr auto 52px;align-items:center;gap:8px;padding:4px 7px;border-radius:5px;background:rgba(255,255,255,.5);}
-.lb-hrow{background:none;padding:0 7px 3px;font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1px;color:#4a3a22;} /* 3.9.1009 the column names: #4a3a22 on the gray board 7.9:1 */
+.lb-hrow{background:none;padding:0 7px 3px;font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;color:#4a3a22;} /* 3.9.1009 the column names: #4a3a22 on the gray board 7.9:1 */
 .lb-crow .dt,.lb-hrow span:last-child{text-align:right;}
-.lb-crow .dt{font-family:'Share Tech Mono',monospace;font-size:12px;color:#4a3a22;}
+.lb-crow .dt{font-family:'Share Tech Mono',monospace;font-size:13px;color:#4a3a22;}
 .lb-crow .rk{font-family:'Bebas Neue',sans-serif;font-size:15px;color:#5c4a2e;text-align:center;line-height:1;} /* 3.9.1009 the rank on the clipboard row: #a08b6a measured 2.39 to 2.58:1, #5c4a2e measures 6.19 to 6.68 (5.52 computed on the darkest row) */
-.lb-crow .nm{font-family:'Share Tech Mono',monospace;font-size:12px;font-weight:bold;color:#2a1a08;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.2px;}
+.lb-crow .nm{font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;color:#2a1a08;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.2px;}
 .lb-crow .v{font-family:'Share Tech Mono',monospace;font-size:13px;font-weight:bold;color:#8b4513;font-variant-numeric:tabular-nums;letter-spacing:.3px;}
 .lb-crow.r1{background:linear-gradient(90deg,rgba(246,220,144,.6),rgba(255,255,255,.5));}
 .lb-crow.r1 .rk{color:#6e3f08;} /* 3.9.1009 the #1 rank: #d99a2b measured 1.54 to 1.92:1 on the gold and gray rows, #6e3f08 measures 5.56 to 6.95 */
@@ -1547,7 +1552,7 @@ body[data-cb="trit"]{
 .rec-title{font-family:'Bebas Neue',sans-serif;font-size:38px;letter-spacing:2px;color:var(--t1);margin:12px 0 8px;}
 .rec-sub{font-family:'Barlow Condensed',sans-serif;font-size:19px;color:var(--t2);line-height:1.5;margin-bottom:22px;}
 .rec-btns{display:flex;flex-direction:column;gap:11px;}
-.rec-dbg{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--t3);margin-top:18px;word-break:break-all;opacity:.65;}
+.rec-dbg{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--t3);margin-top:18px;word-break:break-all;opacity:.65;}
 /* ── v3.5.185 PERFECT WALL CERTIFICATE ──────────────────────────────────────
    Earned only on a genuinely finished wall: every cell filled, sealed, not a
    bail-out. It is deliberately a GAME artifact and says so on its face · the
@@ -1567,7 +1572,7 @@ body[data-cb="trit"]{
   padding:9px 22px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;}
 .cert-btn.ghost{background:transparent;color:var(--t1);}
 #ov-cert .cert-btn{border-color:#e8b65c;} /* 3.9.1009 the certificate is a dark screen in both themes: #e8b65c is 9.29:1 on it (the light theme's #533a12 was 1.64:1) */
-.cert-note{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.5px;
+.cert-note{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.5px;
   color:var(--t2);text-align:center;max-width:460px;line-height:1.5;}
 #daily-result{margin:10px 0;padding:12px;background:#2e2016;border-radius:8px;border:1px solid var(--border2);text-align:left;} /* v3.5.178 explicit dark ground · this panel only ever renders on the dark end screen */
 .dr-head{font-family:'Bebas Neue',sans-serif;font-size:20px;color:var(--acc);letter-spacing:1px;}
@@ -1586,13 +1591,13 @@ body[data-cb="trit"]{
 .dr-empty{color:var(--t3);font-style:italic;padding:6px;}
 /* v3.5.204 SIGN TODAY'S BOARD on the end-screen panel (#daily-result is fixed #2e2016 in both themes, so fixed colors) */
 #dr-sign{margin:6px 0 10px;padding:8px 0;border-top:1px solid rgba(224,150,46,.35);border-bottom:1px solid rgba(224,150,46,.35);}
-.dr-sign-hd{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:1.5px;color:#ffd98a;}
+.dr-sign-hd{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1.5px;color:#ffd98a;}
 .dr-sign-row{display:flex;gap:8px;margin-top:6px;}
 #dr-sign-in{width:88px;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:6px;background:#1c1410;color:#f0e6d4;border:2px solid #e0962e;border-radius:6px;padding:2px 6px;text-transform:uppercase;}
 #dr-sign-in::placeholder{color:#a2917a;opacity:1;}
 #dr-sign-btn{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1.5px;background:#e0962e;color:#241505;border:none;border-radius:6px;padding:6px 14px;min-height:34px;cursor:pointer;}
 #dr-sign-btn:disabled{background:#6b4a1e;color:#f0e6d4;cursor:default;}
-#dr-sign-msg{font-family:'Share Tech Mono',monospace;font-size:12px;color:#c0ad90;min-height:15px;margin-top:5px;}
+#dr-sign-msg{font-family:'Share Tech Mono',monospace;font-size:13px;color:#c0ad90;min-height:15px;margin-top:5px;}
  /* the theme wash was #f4e6cf under the fixed light ink: 1.01:1 */
 #daily-result .dr-row span:first-child{color:#b3a088;} /* rank column: #8a7860 was 3.70:1 on the panel, 3.24:1 on your row; now 6.22 and 5.45 */
 /* ── v2.4.5 POST-SORT REPORT ── */
@@ -1618,15 +1623,15 @@ body[data-cb="trit"]{
 .ps-mast .lg{font-family:'Bebas Neue',sans-serif;font-size:40px;line-height:.85;color:#2a2018;}
 .ps-mast .lg b{color:#5a3306;} /* v3.5.212 the report sits on the gray clipboard: every ink here is 5:1 or better on it */
 .ps-mast .doc{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.15em;color:#3f3020;margin-left:10px;}
-.ps-mast .stamp{font-family:'Share Tech Mono',monospace;font-size:11px;color:#7a1408;border:2px solid #7a1408;border-radius:4px;padding:3px 8px;transform:rotate(-4deg);letter-spacing:.06em;}
+.ps-mast .stamp{font-family:'Share Tech Mono',monospace;font-size:13px;color:#7a1408;border:2px solid #7a1408;border-radius:4px;padding:3px 8px;transform:rotate(-4deg);letter-spacing:.06em;}
 .ps-rule{height:2px;background:#c8791e;margin:0 0 12px;}
 .ps-id{display:grid;grid-template-columns:repeat(4,1fr);gap:1px 22px;font-family:'Share Tech Mono',monospace;margin-bottom:14px;}
 .ps-id div{padding:4px 0;border-bottom:1px dotted #cdbf9f;}
-.ps-id .k{font-size:11px;letter-spacing:.12em;color:#4a3a22;display:block;}
+.ps-id .k{font-size:13px;letter-spacing:.12em;color:#4a3a22;display:block;}
 .ps-id .v{font-size:14px;color:#2a2018;}
 .ps-legend{display:flex;gap:0;margin-bottom:6px;align-items:flex-end;}
-.ps-legend .sp{margin-right:auto;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:11px;letter-spacing:.08em;color:#4a3a22;text-transform:uppercase;align-self:center;}
-.ps-legend .h{width:86px;text-align:center;font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.08em;padding:3px 0;border-radius:3px 3px 0 0;}
+.ps-legend .sp{margin-right:auto;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.08em;color:#4a3a22;text-transform:uppercase;align-self:center;}
+.ps-legend .h{width:86px;text-align:center;font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.08em;padding:3px 0;border-radius:3px 3px 0 0;}
 .ps-legend .h.w{color:#0e6b60;background:#e0efec;}
 .ps-legend .h.s{color:#7e4a0c;background:#f4e6cf;}
 .ps-legend .h.l{color:#6a5130;background:#efe6d0;}
@@ -1637,11 +1642,11 @@ body[data-cb="trit"]{
 .ps-block{break-inside:avoid;margin-bottom:15px;}
 .ps-block h2{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:.07em;color:#2a2018;border-bottom:2px solid #2a2018;padding-bottom:2px;margin:0 0 1px;}
 .sr-h1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
-.ps-block h2 .d{color:#5a3306;font-size:11px;}
+.ps-block h2 .d{color:#5a3306;font-size:13px;}
 .ps-row{display:grid;grid-template-columns:1fr 86px 86px;align-items:center;border-bottom:1px solid #d9cdb4;min-height:22px;}
 .ps-row:nth-child(odd){background:rgba(120,96,40,.022);}
 .ps-row .m{font-family:'Barlow Condensed',sans-serif;font-size:13.5px;font-weight:500;color:#2a2018;padding-left:2px;}
-.ps-row .m.sub{font-size:12px;color:#3f3020;padding-left:12px;}
+.ps-row .m.sub{font-size:13px;color:#3f3020;padding-left:12px;}
 .ps-row .n{font-family:'Share Tech Mono',monospace;font-size:13px;text-align:center;font-variant-numeric:tabular-nums;}
 .ps-row .n.w{color:#053f38;}
 .ps-row .n.s{color:#2a2018;font-weight:bold;}
@@ -1653,14 +1658,14 @@ body[data-cb="trit"]{
 .ps-vmid{flex:1;min-width:160px;}
 .ps-vmid .rk{font-family:'Bebas Neue',sans-serif;font-size:27px;letter-spacing:.04em;color:#2a2018;}
 .ps-vmid .ln{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-size:14px;color:#6a5c48;}
-.ps-vsum{font-family:'Share Tech Mono',monospace;font-size:11px;min-width:210px;flex:0 0 auto;}
+.ps-vsum{font-family:'Share Tech Mono',monospace;font-size:13px;min-width:210px;flex:0 0 auto;}
 .ps-vsum .vr{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dotted #cdbf9f;}
 .ps-vsum .vr .lb{color:#5c4f3b;letter-spacing:.06em;}
 .ps-vsum .vr.s .va{color:#9a5c12;font-weight:bold;}
 .ps-vsum .vr.l .va{color:#5c4f3b;}
-.ps-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;border-top:2px solid #cdbf9f;padding-top:7px;font-family:'Share Tech Mono',monospace;font-size:11px;color:#4a3a22;letter-spacing:.05em;}
+.ps-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;border-top:2px solid #cdbf9f;padding-top:7px;font-family:'Share Tech Mono',monospace;font-size:13px;color:#4a3a22;letter-spacing:.05em;}
 .ps-tools{position:sticky;top:0;display:flex;gap:8px;justify-content:flex-end;margin:-12px -12px 8px 0;}
-.ps-tools button{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:.05em;cursor:pointer;background:#2a2018;color:#f5eede;border:2px solid var(--btn-line);border-radius:6px;padding:7px 12px;min-height:34px;}
+.ps-tools button{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.05em;cursor:pointer;background:#2a2018;color:#f5eede;border:2px solid var(--btn-line);border-radius:6px;padding:7px 12px;min-height:34px;}
 
 /* v3.5.190 PRINT RESULTS PRINTED THE MENU. The old rule restyled #ov-postsort for print but
    never hid anything else, so the start menu, the canvas and the whole HUD stayed in the print
@@ -1736,7 +1741,7 @@ body[data-cb="trit"]{
   <div class="pause-clip">
   <div class="clip-in">
   <div class="pause-title">PAUSED</div>
-  <div class="pause-sub">LOCK IN v3.9.1013</div>
+  <div class="pause-sub">LOCK IN v3.9.1014</div>
   <div class="pause-menu">
     <button class="pmb pmb-resume" onclick="togglePause()">▶ RESUME</button>
     <button class="pmb" onclick="openSettings()">⚙ SETTINGS</button>
@@ -1858,7 +1863,7 @@ body[data-cb="trit"]{
   </div><!-- /#sm-board -->
   <div id="menu-demo-cap"></div>
   <div id="sm-links"><a href="/programs/">For schools &amp; employers</a> · <a href="/for-districts/">Documentation</a> · <a href="privacy.html">Privacy (updated Oct 21)</a> · <a href="terms.html">Terms</a></div><!-- v3.5.202 the in-game notice the privacy policy promises for material changes. v3.9.999: updated Oct 20, the date on the policy; back to "Privacy" after 2026-11-20. -->
-  <div id="sm-footer">LOCK IN v3.9.1013 · © 2026</div>
+  <div id="sm-footer">LOCK IN v3.9.1014 · © 2026</div>
 </div>
 
 <!-- ═══════════════════ SAFETY WRITE-UP (v3.5.68) ═══════════════════ -->
@@ -2015,7 +2020,7 @@ body[data-cb="trit"]{
         </div>
       </div>
 
-      <div class="set-foot">LOCK IN v3.9.1013 · SETTINGS</div>
+      <div class="set-foot">LOCK IN v3.9.1014 · SETTINGS</div>
     </div>
   </div>
 </div>
@@ -2409,7 +2414,7 @@ body[data-cb="trit"]{
 
 <script>
 // ================================================================
-// LOCK IN v3.9.1013
+// LOCK IN v3.9.1014
 // LOCK IN · V. Gonzalez · © 2026
 // LAST STABLE: v2.0.4
 //
@@ -2888,7 +2893,7 @@ function zLog(kind,data){
   if(!ZDATA.events)ZDATA.events=[];
   if(ZDATA.events.length<6000)ZDATA.events.push([Math.round((Date.now()-(S.sessionStartT||Date.now()))/100),kind,data]);
 }
-var LI_APP_VER='3.9.1013'; // the version a crew session records · bump WITH the LOCK IN version
+var LI_APP_VER='3.9.1014'; // the version a crew session records · bump WITH the LOCK IN version
 function zBuildSession(){
   var ah=S.intHistory&&S.intHistory.length?Math.round(S.intHistory.reduce(function(a,b){return a+b;},0)/S.intHistory.length):null;
   var inc=S.incidents||[];
@@ -6098,7 +6103,7 @@ function liShowErr(where,e){
     window.__LI_ERR={where:where,msg:m,stack:(e&&e.stack)||'',mode:gameMode,placed:placed};
     if(window.__LI_ERR_SHOWN)return;window.__LI_ERR_SHOWN=true;
     var d=document.createElement('div');
-    d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#c23a1a;color:#fff;font:12px/1.45 monospace;padding:9px 14px;white-space:pre-wrap;cursor:pointer;';
+    d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#c23a1a;color:#fff;font:13px/1.45 monospace;padding:9px 14px;white-space:pre-wrap;cursor:pointer;';
     d.textContent='LOCK IN caught an error in '+where+' (SCREENSHOT THIS): '+m+'  ||  '+st+'   [tap to dismiss]';
     d.onclick=function(){if(d&&d.parentNode)d.parentNode.removeChild(d);};
     if(document.body)document.body.appendChild(d);
@@ -6119,7 +6124,7 @@ function _watchdog(){
       window.__LI_STALL=st;_reviveN++;
       if(false){_stallShown=true;try{
         var d=document.createElement('div');
-        d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#d4820f;color:#1c1008;font:12px/1.45 monospace;padding:9px 14px;white-space:pre-wrap;cursor:pointer;';
+        d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99999;background:#d4820f;color:#1c1008;font:13px/1.45 monospace;padding:9px 14px;white-space:pre-wrap;cursor:pointer;';
         d.textContent='LOCK IN: render loop stalled and was auto-restarted (SCREENSHOT THIS): '+st+'   [tap to dismiss]';
         d.onclick=function(){if(d&&d.parentNode)d.parentNode.removeChild(d);};
         if(document.body)document.body.appendChild(d);
@@ -6508,7 +6513,7 @@ function drawBackWall(c){
   // v3.5.145 make the SEAL LINE actually visible · it's the primary "where's the finish?" signal; was a near-invisible 1px/.32 line with 7px text
   c.save();c.strokeStyle='rgba(45,192,173,.78)';c.lineWidth=2;c.setLineDash([8,5]);
   c.beginPath();c.moveTo(tL.x,tL.y);c.lineTo(tR.x,tR.y);c.stroke();c.setLineDash([]);
-  c.font='bold 11px Share Tech Mono';c.textAlign='left';c.textBaseline='bottom';
+  c.font='bold 13px Share Tech Mono';c.textAlign='left';c.textBaseline='bottom'; // 3.9.1014 the 13px floor
   c.lineWidth=3;c.strokeStyle='rgba(4,10,8,.9)';c.strokeText('SEAL LINE · FILL TO HERE',tL.x+4,tL.y-3);
   c.fillStyle='#5fe6d2';c.fillText('SEAL LINE · FILL TO HERE',tL.x+4,tL.y-3);c.restore();
 }
@@ -7017,9 +7022,9 @@ function drawBelt(ts){
     bCtx.font='bold 11px Share Tech Mono';bCtx.textAlign='center';bCtx.textBaseline='bottom';
     bCtx.fillText('▼',aX,10);
     if(selBeltRot>0){
-      bCtx.font='bold 11px Share Tech Mono';bCtx.fillStyle='rgba(200,121,30,.85)';
+      bCtx.font='bold 13px Share Tech Mono';bCtx.fillStyle='rgba(200,121,30,.85)'; // 3.9.1014 the 13px floor
       bCtx.textBaseline='top';
-      bCtx.fillText(selBeltRot*90+'°',aX,BH-11);
+      bCtx.fillText(selBeltRot*90+'°',aX,BH-13); // 3.9.1014 two px up for the 13px label
     }
   }
   // v2.3.0 · prune slide-in state for pieces no longer on the belt

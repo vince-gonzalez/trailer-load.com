@@ -2,6 +2,17 @@ LOCK IN · lock-in.html CHANGE LOG
 Moved out of the served page in v3.5.214 (2026-10-20): 318 entries, newest first, exactly as they stood in the page.
 The .changelog folder is in the repository and is not served by the site.
 
+   CHANGE LOG v3.9.1014 - NO HARD BLINK, A 13PX TYPE FLOOR, AND A TIGHTER SECURITY POLICY.
+     I said the jam and special handling alarms flash. They blinked hard on and off twice a second in red. Now every red
+     alarm (BREAK JAM, the chute light, the full smalls tile, a score number in danger) swells from a dull red to an intense
+     one and back every 1.6 seconds, my words: "dull to intense, soft to bright". BREAK JAM's red is #c4321a so its white
+     words read at 5.5:1 at the intense end (the old red was 3.7:1 at 17px on a sideways phone). Reduced Motion still holds
+     every alarm still. The game's security policy drops 'unsafe-eval'; nothing in it uses eval. The type floor is 13px
+     everywhere (my answer, "Everywhere"; it was 11px): 170 sizes on 14 pages, the console sizes that scale with the screen
+     get a 13px minimum, two canvas labels grow, and the guides' sources follow. The belt's pointer and the chute light's
+     glyph are icons and stay small, named in the gate with the reason. .tools/typefloor.py now holds 13px on every public
+     page and reads the font shorthand; the old list of nine pages missed Day One, the guides, programs and daily.
+
    CHANGE LOG v3.9.1013 - AN OUTSIDE REVIEW'S FINDINGS, AND WHO IS PLAYING ON A SHARED COMPUTER.
      An outside review of the live code found three things that held. Integrity 0 read as 100 in three places (a default
      written with ||): the fresh-lock shortcut, the shelf-lock recovery (a lock at 0 jumped the wall back to 100; it adds

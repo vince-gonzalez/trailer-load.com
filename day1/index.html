@@ -27,7 +27,7 @@
      --t1 #2a2018 14.6:1 · --t2 #544738 7.18:1 · --acc-ink #7d4a0e 5.90:1
      --danger-ink #96270d 6.05:1 · --ok-ink #136b39 5.26:1
    --t3 #8a7c66 is 3.25:1 and FAILS AA for body text. Not used anywhere here. */
-small,sub,sup{font-size:11px;}
+small,sub,sup{font-size:13px;}
 :root{--bg:#ece5d8;--bg2:#e3dac9;--bg3:#d9cfbb;--ink:#211a12;--t1:#2a2018;--t2:#544738;
       --acc:#c8791e;--acc-ink:#7d4a0e;--acc-wash:#f6e9d3;--teal:#0a6a5e;
       --danger-ink:#96270d;--danger-wash:#fae3dc;--ok-ink:#136b39;--ok-wash:#dff0e4;
@@ -40,7 +40,7 @@ a{color:var(--teal);}
 .bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;
      padding:10px 22px;background:rgba(236,229,216,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--border);}
 .logo{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:3px;color:var(--ink);text-decoration:none;}
-.bar nav a{font-family:'Share Tech Mono',monospace;font-size:12px;text-decoration:none;margin-left:16px;color:var(--t2);}
+.bar nav a{font-family:'Share Tech Mono',monospace;font-size:13px;text-decoration:none;margin-left:16px;color:var(--t2);}
 .bar nav a:hover{color:var(--acc-ink);}
 .wrap{max-width:880px;margin:0 auto;padding:0 22px;}
 
@@ -50,12 +50,12 @@ h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(50px,8vw,86px);line-heigh
 .standfirst{font-size:22px;color:var(--t2);max-width:660px;margin:0;}
 
 .toc{margin:26px 0 0;padding:16px 18px;background:var(--bg2);border:1px solid var(--border);border-radius:8px;}
-.toc b{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--acc-ink);display:block;margin-bottom:8px;}
+.toc b{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;color:var(--acc-ink);display:block;margin-bottom:8px;}
 .toc a{display:inline-block;margin:0 14px 6px 0;font-family:'Share Tech Mono',monospace;font-size:13px;}
 
 .strip{padding:40px 0 10px;border-top:1px solid var(--border);}
 .strip:first-of-type{border-top:none;}
-.num{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--acc-ink);}
+.num{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;color:var(--acc-ink);}
 h2{font-family:'Bebas Neue',sans-serif;font-size:40px;letter-spacing:1px;margin:4px 0 4px;color:var(--ink);}
 .rule-line{font-size:23px;color:var(--ink);font-weight:600;margin:0 0 16px;max-width:680px;}
 p{max-width:680px;}
@@ -65,7 +65,7 @@ li{margin-bottom:7px;}
 
 figure{margin:22px 0;}
 figure img{width:100%;display:block;border:1px solid var(--border2);border-radius:8px;background:var(--bg3);}
-figcaption{font-family:'Share Tech Mono',monospace;font-size:12.5px;color:var(--t2);margin-top:7px;letter-spacing:.3px;}
+figcaption{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--t2);margin-top:7px;letter-spacing:.3px;}
 figcaption b{color:var(--acc-ink);}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
 .pair figure{margin:22px 0 0;}
@@ -73,19 +73,19 @@ figcaption b{color:var(--acc-ink);}
 .callout{border-left:5px solid var(--acc);background:var(--acc-wash);padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0;max-width:700px;}
 .callout.bad{border-left-color:var(--danger-ink);background:var(--danger-wash);}
 .callout.good{border-left-color:var(--ok-ink);background:var(--ok-wash);}
-.callout .lbl{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:2px;display:block;margin-bottom:5px;color:var(--acc-ink);}
+.callout .lbl{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;display:block;margin-bottom:5px;color:var(--acc-ink);}
 .callout.bad .lbl{color:var(--danger-ink);}
 .callout.good .lbl{color:var(--ok-ink);}
 .callout p{margin:0;max-width:none;}
 
 table{border-collapse:collapse;width:100%;max-width:700px;margin:16px 0;font-size:17px;}
 th,td{text-align:left;padding:7px 12px;border-bottom:1px solid var(--border);}
-th{font-family:'Share Tech Mono',monospace;font-size:11.5px;letter-spacing:1.5px;color:var(--acc-ink);
+th{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1.5px;color:var(--acc-ink);
    text-transform:uppercase;background:var(--bg2);}
 td.n{font-family:'Share Tech Mono',monospace;}
 
 footer{border-top:3px solid var(--acc);margin-top:40px;padding:26px 0 46px;
-  font-family:'Share Tech Mono',monospace;font-size:12.5px;color:var(--t2);}
+  font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--t2);}
 footer a{color:var(--teal);}
 .disclaim{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px 16px;margin:22px 0 0;font-size:16px;color:var(--t2);max-width:700px;}
 
