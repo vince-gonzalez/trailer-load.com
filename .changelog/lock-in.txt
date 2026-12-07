@@ -2,6 +2,16 @@ LOCK IN · lock-in.html CHANGE LOG
 Moved out of the served page in v3.5.214 (2026-10-20): 318 entries, newest first, exactly as they stood in the page.
 The .changelog folder is in the repository and is not served by the site.
 
+   CHANGE LOG v3.9.1015 - THE GRADE SAYS WHAT COST IT, AND A SIGN-UP TELLS ME.
+     A Daily wall graded D read "Loose load · real cubes going to waste" on the same screen as DENSITY 100% and 20
+     shelves. The math was right: the D came from somewhere else. The B, C and D sentences were fixed text about gaps,
+     whatever pulled the score down. Now each part of the grade is measured as points lost (safety incidents, crushed
+     boxes, wall integrity, density, shelves, pace) and the sentence names the biggest one. A safety-incident grade on a
+     tight wall says so. A, A+ and F keep their words. The formula and the letter bands are unchanged.
+     The API emails me when someone makes an instructor account, and again if they sign up a second time without
+     confirming, which means the confirmation email is not reaching them. A partner said she would make a crew; no
+     account was ever made, and nothing would have told me either way. The address is ALERT_TO on the Worker.
+
    CHANGE LOG v3.9.1014 - NO HARD BLINK, A 13PX TYPE FLOOR, AND A TIGHTER SECURITY POLICY.
      I said the jam and special handling alarms flash. They blinked hard on and off twice a second in red. Now every red
      alarm (BREAK JAM, the chute light, the full smalls tile, a score number in danger) swells from a dull red to an intense

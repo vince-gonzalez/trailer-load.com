@@ -613,6 +613,7 @@ var AUTH = {
     }
     var t = await oneTimeLink(c, id, 'verify', 1440, h);
     if (t) await mailVerify(c, email, t);
+    await alertOwner(c, who ? 'again' : 'new', email);
     return json(done);
   },
 
@@ -729,6 +730,22 @@ var AUTH = {
     return json({ ok: true, msg: 'Account unlocked. Sign in.' });
   }
 };
+
+// 3.9.1015 A sign-up tells me. A partner said she would make a crew and I had no way to know whether she tried: no
+// account was ever made, and nothing would have told me if one had been. env.ALERT_TO is my address, set on the Worker;
+// with none set, nothing is sent. 'again' is a second sign-up on an address that never confirmed, which usually means
+// the confirmation email did not arrive (junk folder, or a school or agency filter).
+async function alertOwner(c, kind, email) {
+  var to = c.env.ALERT_TO;
+  if (!to || !okEmail(to)) return;
+  var when = nowIso();
+  var subject = kind === 'again' ? 'LOCK IN: sign-up again, not confirmed yet: ' + email : 'LOCK IN: new instructor sign-up: ' + email;
+  var text = (kind === 'again'
+    ? email + ' signed up again at ' + when + ' (UTC). The account was made earlier and never confirmed, so the confirmation email may not be reaching them. It may be in their junk folder.'
+    : email + ' made a LOCK IN instructor account at ' + when + ' (UTC). It is not confirmed yet: they still need to open the link in the confirmation email.') +
+    '\n\nThe dashboard: ' + dash(c, '');
+  await sendMail(c, to, subject, text);
+}
 
 async function mailVerify(c, to, token) {
   return sendMail(c, to, 'Confirm your LOCK IN instructor account',

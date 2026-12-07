@@ -40,7 +40,7 @@
 small,sub,sup{font-size:13px;}
 
 /* ================================================================
-   LOCK IN v3.9.1014
+   LOCK IN v3.9.1015
    LOCK IN · V. Gonzalez · © 2026
    CSS: Warm-industrial LIGHT dock (default), warm-dark toggle, amber+teal.
 
@@ -1741,7 +1741,7 @@ body[data-cb="trit"]{
   <div class="pause-clip">
   <div class="clip-in">
   <div class="pause-title">PAUSED</div>
-  <div class="pause-sub">LOCK IN v3.9.1014</div>
+  <div class="pause-sub">LOCK IN v3.9.1015</div>
   <div class="pause-menu">
     <button class="pmb pmb-resume" onclick="togglePause()">▶ RESUME</button>
     <button class="pmb" onclick="openSettings()">⚙ SETTINGS</button>
@@ -1863,7 +1863,7 @@ body[data-cb="trit"]{
   </div><!-- /#sm-board -->
   <div id="menu-demo-cap"></div>
   <div id="sm-links"><a href="/programs/">For schools &amp; employers</a> · <a href="/for-districts/">Documentation</a> · <a href="privacy.html">Privacy (updated Oct 21)</a> · <a href="terms.html">Terms</a></div><!-- v3.5.202 the in-game notice the privacy policy promises for material changes. v3.9.999: updated Oct 20, the date on the policy; back to "Privacy" after 2026-11-20. -->
-  <div id="sm-footer">LOCK IN v3.9.1014 · © 2026</div>
+  <div id="sm-footer">LOCK IN v3.9.1015 · © 2026</div>
 </div>
 
 <!-- ═══════════════════ SAFETY WRITE-UP (v3.5.68) ═══════════════════ -->
@@ -2020,7 +2020,7 @@ body[data-cb="trit"]{
         </div>
       </div>
 
-      <div class="set-foot">LOCK IN v3.9.1014 · SETTINGS</div>
+      <div class="set-foot">LOCK IN v3.9.1015 · SETTINGS</div>
     </div>
   </div>
 </div>
@@ -2414,7 +2414,7 @@ body[data-cb="trit"]{
 
 <script>
 // ================================================================
-// LOCK IN v3.9.1014
+// LOCK IN v3.9.1015
 // LOCK IN · V. Gonzalez · © 2026
 // LAST STABLE: v2.0.4
 //
@@ -2893,7 +2893,7 @@ function zLog(kind,data){
   if(!ZDATA.events)ZDATA.events=[];
   if(ZDATA.events.length<6000)ZDATA.events.push([Math.round((Date.now()-(S.sessionStartT||Date.now()))/100),kind,data]);
 }
-var LI_APP_VER='3.9.1014'; // the version a crew session records · bump WITH the LOCK IN version
+var LI_APP_VER='3.9.1015'; // the version a crew session records · bump WITH the LOCK IN version
 function zBuildSession(){
   var ah=S.intHistory&&S.intHistory.length?Math.round(S.intHistory.reduce(function(a,b){return a+b;},0)/S.intHistory.length):null;
   var inc=S.incidents||[];
@@ -8377,12 +8377,34 @@ function sessionGrade(){
   // and half a job is a failing grade. Detect a truly-empty wall (nothing placed) and hard-fail it.
   var _filled=(typeof countFilled==='function'&&typeof GW!=='undefined'&&G&&G.grid)?countFilled():((typeof placed!=='undefined')?placed:1);
   if(_filled<=0){return {pts:0,g:'F',rank:'NOT LOADED',verd:'Nothing in the trailer yet. Start with a solid floor row.',clr:'var(--danger)',ai:0,inc:inc};}
+  // 3.9.1015 THE VERDICT NAMES WHAT COST THE POINTS. B, C and D used to say "loose load / pack the gaps" whatever pulled
+  // the score down, so a 100%-density wall graded D on safety incidents read "Loose load" beside DENSITY 100%. Each term
+  // of the formula above is measured as points lost, and the biggest one is the sentence. Ties go in this order.
+  var _gm=0.25+0.75*ad,_base=10+ai*0.45+Math.min(20,shf*4)+Math.min(22,pph/9);
+  var _loss=[
+    ['safety',inc*10],
+    ['crush',crn*4],
+    ['integ',(100-ai)*0.45*_gm],
+    ['dens',_base*(1-_gm)],
+    ['shelf',(20-Math.min(20,shf*4))*_gm],
+    ['pace',(22-Math.min(22,pph/9))*_gm]
+  ],_top=_loss[0];
+  for(k=1;k<_loss.length;k++){if(_loss[k][1]>_top[1])_top=_loss[k];}
+  var _tight=(ad>=0.9)?' The wall itself was tight.':'';
+  var cause={
+    safety:(inc===1?'One safety incident':inc+' safety incidents')+' cost this grade.'+_tight,
+    crush:(crn===1?'One crushed box':crn+' crushed boxes')+' cost this grade. Heavy freight low, nothing heavy on a fragile.',
+    integ:'Wall integrity cost this grade · '+Math.round(ai)+'% average. Support every box and taper the stack.',
+    dens:'Loose load · real cubes going to waste. Square it up and pack the gaps.',
+    shelf:'Few shelves locked · close a full row before building up.',
+    pace:'Pace cost this grade · peak '+Math.round(pph)+' pieces/hr. Keep it clean, then build speed.'
+  }[_top[0]];
   var g,rank,verd,clr;
   if(pts>=95){g='A+';rank='YARD LEGEND';verd='Elite. Near-gapless, dead-square, spotless safety. Almost nobody loads like this.';clr='var(--ok)';}
   else if(pts>=87){g='A';rank='DOCK VETERAN';verd='Tight, square, safe · a hair off perfect. Veteran work.';clr='var(--ok)';}
-  else if(pts>=76){g='B';rank='SOLID HAND';verd='Strong wall, but real cubes left behind or a loose spot.';clr='var(--teal)';}
-  else if(pts>=62){g='C';rank='GREENHORN+';verd='You made the door. Now make it TIGHT · pack the gaps.';clr='var(--warn)';}
-  else if(pts>=48){g='D';rank='ROOKIE';verd='Loose load · real cubes going to waste. Square it up and pack the gaps.';clr='var(--warn)';}
+  else if(pts>=76){g='B';rank='SOLID HAND';verd='Strong wall. '+cause;clr='var(--teal)';}
+  else if(pts>=62){g='C';rank='GREENHORN+';verd='You made the door. '+cause;clr='var(--warn)';}
+  else if(pts>=48){g='D';rank='ROOKIE';verd=cause;clr='var(--warn)';}
   else{g='F';rank='RE-TRAIN';verd=(inc>=2?'Safety record flagged · slow down.':'Floor first, support everything, fill the gaps. Run it back.');clr='var(--danger)';}
   return {pts:pts,g:g,rank:rank,verd:verd,clr:clr,ai:Math.round(ai),inc:inc};
 }
